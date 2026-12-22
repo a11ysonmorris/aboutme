@@ -63,18 +63,12 @@ nav.scrolled{background:var(--white);color:var(--black);border-bottom:1px solid 
 .section-title,.about-left h2{font:400 clamp(3.2rem,9.5vw,9rem)/.95 var(--display);letter-spacing:-.03em;}
 .section-title{margin-bottom:clamp(2rem,4vw,4rem);}
 
-/* Sturdier cut of the display face at smaller sizes, so thin strokes stay readable */
-.nav-logo,.marquee-track span,.about-left h2+p,.feat-org,.exp-role,.skill-group-title,.res-title,.award-title,.contact-kicker{
-  font-variation-settings:'opsz' 11;
-}
-.stat-n{font-variation-settings:'opsz' 36;}
-
 /* ABOUT */
 .about-left{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem 2rem;}
 .about-left h2{grid-column:1/-1;margin-bottom:clamp(1rem,3vw,3rem);}
 .about-left p{grid-column:8/-1;max-width:60ch;}
-.about-left h2+p{grid-column:1/8;font:400 clamp(1.5rem,2.5vw,2.35rem)/1.3 var(--display);max-width:30em;padding-right:1rem;}
-.about-left h2+p strong{font-weight:400;}
+.about-left h2+p{grid-column:1/8;font:400 clamp(1.35rem,2vw,1.9rem)/1.4 var(--text);max-width:30em;padding-right:1rem;}
+.about-left h2+p strong{font-weight:600;}
 .about-left p strong{font-weight:600;}
 .stats-wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem 3rem;margin-top:clamp(3rem,6vw,6rem);border-top:1px solid var(--black);padding-top:1.5rem;}
 .stat-n{display:block;font:400 clamp(2.6rem,5vw,4.75rem)/1.05 var(--display);letter-spacing:-.02em;}
@@ -84,8 +78,8 @@ nav.scrolled{background:var(--white);color:var(--black);border-bottom:1px solid 
 #experience{padding-top:0;}
 .exp-featured{background:var(--pink);margin:0 calc(var(--pad)*-1);padding:clamp(2rem,4vw,3.5rem) var(--pad) clamp(2.5rem,5vw,4.5rem);}
 .feat-badge{font-weight:600;}
-.feat-role{font:400 clamp(4.2rem,17vw,17rem)/.95 var(--display);letter-spacing:-.04em;margin:.1em 0 .12em -.04em;}
-.feat-org{font:400 clamp(1.5rem,3vw,2.75rem)/1.2 var(--display);}
+.feat-role{font:400 clamp(2.4rem,5vw,4.75rem)/1.05 var(--display);letter-spacing:-.02em;margin:.15em 0 .1em -.02em;}
+.feat-org{font:400 clamp(1.25rem,2vw,1.75rem)/1.3 var(--display);}
 .exp-card{
   display:grid;grid-template-columns:2fr 5fr 5fr;grid-template-rows:auto 1fr auto;column-gap:2rem;
   padding:2rem 0 2.25rem;border-bottom:1px solid var(--black);
@@ -163,4 +157,14 @@ footer{background:var(--black);color:#b5b5b5;display:flex;flex-wrap:wrap;justify
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}
   .marquee-track{animation:none;}
+}
+
+/* STURDIER DISPLAY FACE
+   Keeps the thin strokes readable. This must stay at the end of the file:
+   every `font:` shorthand resets font-variation-settings. */
+.nav-logo,.nav-links a,.marquee-track span,.feat-org,.exp-role,.skill-group-title,.res-title,.award-title,.contact-kicker{
+  font-variation-settings:'opsz' 11;
+}
+.hero-name,.section-title,.about-left h2,.feat-role,.stat-n,.contact-h{
+  font-variation-settings:'opsz' 18;
 }
