@@ -77,8 +77,9 @@ nav.scrolled{background:var(--white);color:var(--black);border-bottom:1px solid 
 
 /* EXPERIENCE */
 #experience{padding-top:0;}
-.exp-featured{background:var(--pink);margin:0 calc(var(--pad)*-1);padding:clamp(1.75rem,3vw,2.75rem) var(--pad);}
-.feat-badge{font-weight:600;}
+#experience>.section-title{background:var(--pink);margin:0 calc(var(--pad)*-1);padding:clamp(2.5rem,5vw,5rem) var(--pad) clamp(2rem,4vw,4rem);}
+.exp-featured{background:var(--black);color:var(--white);margin:0 calc(var(--pad)*-1);padding:clamp(1.75rem,3vw,2.75rem) var(--pad);}
+.feat-badge{font-weight:600;color:var(--pink);}
 .feat-role{font:500 clamp(2.1rem,4.2vw,4.1rem)/1.1 var(--display);letter-spacing:-.02em;margin:.25em 0 .1em;}
 .feat-org{font-size:1.25rem;}
 .exp-card{
